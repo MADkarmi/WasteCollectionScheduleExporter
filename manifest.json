@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Druk Harmonogramu",
+  "description": "Eksport harmonogramu wywozu odpadów w gminie Jasienica do PDF i ICS.",
+  "version": "2.0.0",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://jasienica.pl/pl/page/eko/gospodarka-odpadami/harmonogram*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "libs/pdfmake.js",
+        "libs/vfs_fonts.js",
+        "app.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

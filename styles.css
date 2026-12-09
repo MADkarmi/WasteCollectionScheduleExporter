@@ -1,0 +1,138 @@
+.waste-export-panel {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 18px 0;
+    padding: 16px 18px;
+    border: 1px solid #d9e0e5;
+    border-radius: 8px;
+    background: #f8fafb;
+    color: #263238;
+    font-family: inherit;
+}
+
+.waste-export-panel__heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.waste-export-panel__heading strong {
+    font-size: 16px;
+}
+
+.waste-export-panel__heading span,
+.waste-export-panel__note {
+    color: #667780;
+    font-size: 12px;
+}
+
+.waste-export-panel__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.waste-export-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 9px 15px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.waste-export-button--pdf {
+    border-color: #1769aa;
+    background: #1769aa;
+    color: #fff;
+}
+
+.waste-export-button--pdf:hover {
+    background: #12578f;
+}
+
+.waste-export-button--ics {
+    border-color: #aebbc3;
+    background: #fff;
+    color: #263238;
+}
+
+.waste-export-button--ics:hover {
+    background: #edf2f5;
+}
+
+.waste-export-button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.waste-export-button span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 29px;
+    height: 23px;
+    padding: 0 4px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.waste-export-button--ics span {
+    background: #e8eef2;
+}
+
+.waste-export-panel__note {
+    margin: 10px 0 0;
+    line-height: 1.45;
+}
+
+.waste-export-panel__reminder {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.waste-export-panel__reminder label {
+    font-weight: 600;
+}
+
+.waste-export-panel__reminder select {
+    min-width: 100px;
+    padding: 8px 12px;
+    border: 1px solid #aebbc3;
+    border-radius: 5px;
+    background: #fff;
+    color: #263238;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .waste-export-panel__heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .waste-export-panel__actions {
+        flex-direction: column;
+    }
+
+    .waste-export-button {
+        width: 100%;
+    }
+}
