@@ -2,6 +2,9 @@
 
 Rozszerzenie Chrome umożliwiające eksport widocznego harmonogramu odbioru odpadów dla Gminy Jasienica do plików PDF oraz iCalendar (`.ics`).
 
+## Zastrzeżenie
+To niezależne narzędzie, niepowiązane z Gminą Jasienica i przez nią niezatwierdzone. Harmonogram źródłowy jest udostępniany przez stronę Gminy Jasienica. Użytkownik powinien zweryfikować terminy z oficjalnym komunikatem gminy.
+
 ## Funkcje
 
 - odczyt terminów i rodzajów odpadów z harmonogramu wyświetlonego na stronie Gminy Jasienica;
@@ -27,10 +30,6 @@ Szczegóły opisuje plik `PRIVACY_POLICY.md`. Przed publikacją należy udostęp
 
 - [pdfmake 0.2.12](https://github.com/bpampuch/pdfmake) — biblioteka do generowania PDF; licencja MIT.
 - Czcionki Roboto dołączone w `libs/vfs_fonts.js` — informacje licencyjne znajdują się w `THIRD_PARTY_NOTICES.md`.
-
-## Zastrzeżenie
-
-To niezależne narzędzie, niepowiązane z Gminą Jasienica i przez nią niezatwierdzone. Harmonogram źródłowy jest udostępniany przez stronę Gminy Jasienica. Użytkownik powinien zweryfikować terminy z oficjalnym komunikatem gminy.
 
 
 ## Licencja
