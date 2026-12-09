@@ -31,3 +31,9 @@ Szczegóły opisuje plik `PRIVACY_POLICY.md`. Przed publikacją należy udostęp
 ## Zastrzeżenie
 
 To niezależne narzędzie, niepowiązane z Gminą Jasienica i przez nią niezatwierdzone. Harmonogram źródłowy jest udostępniany przez stronę Gminy Jasienica. Użytkownik powinien zweryfikować terminy z oficjalnym komunikatem gminy.
+
+
+## Licencja
+
+Kod źródłowy projektu jest udostępniany na licencji MIT. Pełny tekst znajduje się w pliku `LICENSE`.
+Licencje bibliotek i innych komponentów zewnętrznych mogą być odmienne — szczegóły znajdują się w `THIRD_PARTY_NOTICES.md`.

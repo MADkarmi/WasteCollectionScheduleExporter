@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Druk Harmonogramu",
-  "description": "Eksport harmonogramu wywozu odpadów w gminie Jasienica do PDF i ICS.",
+  "name": "Druk Harmonogramu Wywozu Odpadów dla Gminy Jasienica",
+  "description": "Eksport harmonogramu wywozu odpadów w gminie Jasienica do plików PDF i ICS.",
   "version": "2.0.0",
   "permissions": [],
   "content_scripts": [

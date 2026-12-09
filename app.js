@@ -164,7 +164,7 @@
     function readSchedule() {
         const calendar = document.querySelector('.months-container');
         if (!calendar) {
-            throw new Error('Nie znaleziono harmonogramu (.months-container).');
+            throw new Error('Nie znaleziono kontenera harmonogramu (.months-container).');
         }
 
         const months = [];
