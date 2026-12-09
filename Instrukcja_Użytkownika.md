@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/b1ffc0ce-6198-41b6-a476-9ea6fbac38fc
-
 ## Krok 1 - Instalacja.
 
 Aby korzystać z rozszerzenia Druk Harmonogramu Wywozu Odpadów dla Gminy Jasienica, należy najpierw zainstalować je w przeglądarce Google Chrome.
