@@ -7,7 +7,7 @@ Aby korzystać z rozszerzenia Druk Harmonogramu Wywozu Odpadów dla Gminy Jasien
 
 ### Instalacja z poziomu google store
 
-**pending**
+[Dodaj do przeglądarki z poziomu Chrome Web Store](https://chromewebstore.google.com/detail/druk-harmonogramu-wywozu/bgfhmcinchgconcnhgonbkbedidlhlkl)
 
 ### Instalacja manualna
 1. Pobierz kod repozytorium w wersji ZIP i rozpakuj ją w wybranym miejscu
